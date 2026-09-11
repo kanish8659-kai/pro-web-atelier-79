@@ -265,12 +265,12 @@ export function PricingSection() {
               </li>
             ))}
           </ul>
-          <a
-            href="#"
+          <Link
+            to="/chat"
             className="mt-8 font-sans text-sm font-medium text-ink/70 text-center px-5 py-2.5 rounded-[10px] ring-1 ring-ink/10 hover:text-ink"
           >
             Start free
-          </a>
+          </Link>
         </div>
         <div className="relative rounded-[20px] bg-ink text-paper p-7 flex flex-col ring-1 ring-ink/10">
           <span className="absolute top-0 right-6 -translate-y-1/2 font-mono text-[10px] uppercase tracking-[0.16em] bg-accent text-ink px-2.5 py-1 rounded-full">
@@ -318,7 +318,7 @@ export function ClosingCta() {
           Set the goal once. StudyPilot handles the re-routing, the timing, and the proof.
         </p>
         <Link
-          to="/pricing"
+          to="/chat"
           className="inline-block mt-8 font-sans text-sm font-medium bg-ink text-paper px-6 py-3 rounded-[10px] ring-1 ring-ink/10"
         >
           Start free — no card

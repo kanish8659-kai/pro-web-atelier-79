@@ -50,7 +50,7 @@ function Index() {
             </p>
             <div className="flex flex-wrap items-center gap-3 mt-8">
               <Link
-                to="/pricing"
+                to="/chat"
                 className="font-sans text-sm font-medium text-ink bg-accent px-5 py-2.5 rounded-[10px] ring-1 ring-accent/40"
               >
                 Start free — no card
