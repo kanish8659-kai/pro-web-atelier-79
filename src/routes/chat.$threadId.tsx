@@ -37,7 +37,7 @@ function ThreadPage() {
     );
   }
 
-  const title = threads.find((t) => t.id === threadId)?.title ?? "New plan";
+  const title = threads.find((t) => t.id === threadId)?.title ?? "New chat";
 
   return (
     <ChatWindow
