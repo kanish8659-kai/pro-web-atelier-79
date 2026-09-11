@@ -1,6 +1,6 @@
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useEffect, useRef } from "react";
-import { useChatContext } from "./chat";
+import { useChatContext } from "@/lib/chat-context";
 
 export const Route = createFileRoute("/chat/")({
   component: ChatIndex,

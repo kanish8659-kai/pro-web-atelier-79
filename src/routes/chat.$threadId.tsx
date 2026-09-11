@@ -4,7 +4,7 @@ import type { UIMessage } from "ai";
 import { toast } from "sonner";
 import { ChatWindow } from "@/components/chat-window";
 import { loadMessages } from "@/lib/chat-db";
-import { useChatContext } from "./chat";
+import { useChatContext } from "@/lib/chat-context";
 
 export const Route = createFileRoute("/chat/$threadId")({
   component: ThreadPage,

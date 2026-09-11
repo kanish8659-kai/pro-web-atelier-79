@@ -1,10 +1,11 @@
 import { createFileRoute, Link, Outlet, useNavigate, useParams } from "@tanstack/react-router";
-import { createContext, useCallback, useContext, useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { toast } from "sonner";
 import { Plus, Trash2, LogOut } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/use-auth";
 import { createThread, deleteThread, listThreads, type Thread } from "@/lib/chat-db";
+import { ChatContext } from "@/lib/chat-context";
 
 export const Route = createFileRoute("/chat")({
   head: () => ({
