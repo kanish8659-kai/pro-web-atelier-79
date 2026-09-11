@@ -24,21 +24,6 @@ export const Route = createFileRoute("/chat")({
   component: ChatLayout,
 });
 
-type ChatContextValue = {
-  userId: string;
-  threads: Thread[];
-  refreshThreads: () => Promise<void>;
-  newThread: () => Promise<Thread | null>;
-};
-
-const ChatContext = createContext<ChatContextValue | null>(null);
-
-export function useChatContext() {
-  const ctx = useContext(ChatContext);
-  if (!ctx) throw new Error("useChatContext must be used inside the chat layout");
-  return ctx;
-}
-
 function ChatLayout() {
   const { user, loading } = useAuth();
   const navigate = useNavigate();
