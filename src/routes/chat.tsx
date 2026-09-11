@@ -1,10 +1,11 @@
 import { createFileRoute, Link, Outlet, useNavigate, useParams } from "@tanstack/react-router";
-import { createContext, useCallback, useContext, useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { toast } from "sonner";
 import { Plus, Trash2, LogOut } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/use-auth";
 import { createThread, deleteThread, listThreads, type Thread } from "@/lib/chat-db";
+import { ChatContext } from "@/lib/chat-context";
 
 export const Route = createFileRoute("/chat")({
   head: () => ({
@@ -22,21 +23,6 @@ export const Route = createFileRoute("/chat")({
   }),
   component: ChatLayout,
 });
-
-type ChatContextValue = {
-  userId: string;
-  threads: Thread[];
-  refreshThreads: () => Promise<void>;
-  newThread: () => Promise<Thread | null>;
-};
-
-const ChatContext = createContext<ChatContextValue | null>(null);
-
-export function useChatContext() {
-  const ctx = useContext(ChatContext);
-  if (!ctx) throw new Error("useChatContext must be used inside the chat layout");
-  return ctx;
-}
 
 function ChatLayout() {
   const { user, loading } = useAuth();

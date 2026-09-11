@@ -38,7 +38,7 @@ export function ChatWindow({
   onThreadUpdated: () => void;
 }) {
   const [text, setText] = useState("");
-  const titledRef = useRef(threadTitle !== "New plan");
+  const titledRef = useRef(threadTitle !== "New chat");
   const transport = useMemo(() => new DefaultChatTransport({ api: "/api/chat" }), []);
 
   const { messages, sendMessage, status } = useChat({
@@ -56,7 +56,7 @@ export function ChatWindow({
   });
 
   useEffect(() => {
-    titledRef.current = threadTitle !== "New plan";
+    titledRef.current = threadTitle !== "New chat";
   }, [threadId, threadTitle]);
 
   const busy = status === "submitted" || status === "streaming";

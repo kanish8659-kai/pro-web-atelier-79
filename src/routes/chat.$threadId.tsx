@@ -4,7 +4,7 @@ import type { UIMessage } from "ai";
 import { toast } from "sonner";
 import { ChatWindow } from "@/components/chat-window";
 import { loadMessages } from "@/lib/chat-db";
-import { useChatContext } from "./chat";
+import { useChatContext } from "@/lib/chat-context";
 
 export const Route = createFileRoute("/chat/$threadId")({
   component: ThreadPage,
@@ -37,7 +37,7 @@ function ThreadPage() {
     );
   }
 
-  const title = threads.find((t) => t.id === threadId)?.title ?? "New plan";
+  const title = threads.find((t) => t.id === threadId)?.title ?? "New chat";
 
   return (
     <ChatWindow

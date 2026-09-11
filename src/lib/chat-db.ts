@@ -17,7 +17,7 @@ export async function listThreads(): Promise<Thread[]> {
   return data ?? [];
 }
 
-export async function createThread(userId: string, title = "New plan"): Promise<Thread> {
+export async function createThread(userId: string, title = "New chat"): Promise<Thread> {
   const { data, error } = await supabase
     .from("chat_threads")
     .insert({ user_id: userId, title })
