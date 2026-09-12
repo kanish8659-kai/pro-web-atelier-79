@@ -39,16 +39,40 @@ function AuthPage() {
     setBusy(true);
     try {
       if (mode === "signup") {
-        const { error } = await supabase.auth.signUp({
+        const { data, error } = await supabase.auth.signUp({
           email,
           password,
           options: { emailRedirectTo: `${window.location.origin}/chat` },
         });
         if (error) throw error;
-        toast.success("Account created — check your inbox if confirmation is required.");
+
+        // Supabase returns a user with no identities when the email already exists.
+        if (data.user && (data.user.identities?.length ?? 0) === 0) {
+          setMode("signin");
+          toast.error("That email already has an account. Sign in instead, or use Continue with Google.");
+          return;
+        }
+
+        if (!data.session) {
+          const { error: signInError } = await supabase.auth.signInWithPassword({ email, password });
+          if (signInError) {
+            toast.success("Account created — check your inbox to confirm, then sign in.");
+            setMode("signin");
+            return;
+          }
+        }
+        toast.success("Account created. Welcome aboard!");
       } else {
         const { error } = await supabase.auth.signInWithPassword({ email, password });
-        if (error) throw error;
+        if (error) {
+          if (error.message.toLowerCase().includes("invalid login")) {
+            toast.error(
+              "Email or password doesn't match. If you joined with Google, use Continue with Google.",
+            );
+            return;
+          }
+          throw error;
+        }
       }
     } catch (err) {
       toast.error(err instanceof Error ? err.message : "Something went wrong");
@@ -56,6 +80,7 @@ function AuthPage() {
       setBusy(false);
     }
   }
+
 
   async function withGoogle() {
     try {
