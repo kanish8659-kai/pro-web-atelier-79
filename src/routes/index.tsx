@@ -1,4 +1,6 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
+import { useEffect } from "react";
+import { useAuth } from "@/hooks/use-auth";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import {
@@ -31,6 +33,19 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
+  const navigate = useNavigate();
+  const { session, loading } = useAuth();
+
+  // After Google sign-in redirects back to the homepage, send the user to chat.
+  useEffect(() => {
+    if (loading) return;
+    const dest = sessionStorage.getItem("kai_post_auth");
+    if (dest && session) {
+      sessionStorage.removeItem("kai_post_auth");
+      navigate({ to: "/chat" });
+    }
+  }, [loading, session, navigate]);
+
   return (
     <div className="min-h-screen bg-background">
       <SiteHeader />
