@@ -84,8 +84,21 @@ function AuthPage() {
 
   async function withGoogle() {
     try {
-      await lovable.auth.signInWithOAuth("google", { redirect_uri: window.location.origin });
+      // Remember where to go once Google sends the browser back to the homepage.
+      sessionStorage.setItem("kai_post_auth", "/chat");
+      const result = await lovable.auth.signInWithOAuth("google", {
+        redirect_uri: window.location.origin,
+      });
+      if (result.error) {
+        sessionStorage.removeItem("kai_post_auth");
+        toast.error(result.error.message || "Google sign-in failed");
+        return;
+      }
+      if (result.redirected) return; // full-page redirect; homepage handles the return
+      sessionStorage.removeItem("kai_post_auth");
+      navigate({ to: "/chat" });
     } catch (err) {
+      sessionStorage.removeItem("kai_post_auth");
       toast.error(err instanceof Error ? err.message : "Google sign-in failed");
     }
   }
