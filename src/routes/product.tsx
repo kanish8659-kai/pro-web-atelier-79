@@ -6,13 +6,13 @@ import { PlanBoard, EngineSection, ClosingCta } from "@/components/sections";
 export const Route = createFileRoute("/product")({
   head: () => ({
     meta: [
-      { title: "Product — StudyPilot AI scheduling engine" },
+      { title: "Product — KAI scheduling engine" },
       {
         name: "description",
         content:
-          "Inside StudyPilot AI: adaptive re-planning, weak-topic prioritization, spaced revision timing and progress analytics.",
+          "Inside KAI: adaptive re-planning, weak-topic prioritization, spaced revision timing and progress analytics.",
       },
-      { property: "og:title", content: "Product — StudyPilot AI scheduling engine" },
+      { property: "og:title", content: "Product — KAI scheduling engine" },
       {
         property: "og:description",
         content: "Adaptive re-planning, weak-topic prioritization and spaced revision, in one instrument panel.",

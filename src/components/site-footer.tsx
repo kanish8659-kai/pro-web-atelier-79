@@ -8,7 +8,7 @@ export function SiteFooter() {
           <div className="size-6 rounded-md bg-accent/15 grid place-items-center text-accent font-mono font-semibold text-xs ring-1 ring-accent/25">
             SP
           </div>
-          <span className="font-sans font-semibold text-ink text-sm tracking-tight">StudyPilot</span>
+          <span className="font-sans font-semibold text-ink text-sm tracking-tight">KAI</span>
         </div>
         <div className="flex items-center gap-6 font-sans text-sm text-ink/50">
           <Link to="/pricing" className="hover:text-ink">

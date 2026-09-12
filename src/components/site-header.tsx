@@ -7,7 +7,7 @@ export function SiteHeader() {
         <div className="size-7 rounded-lg bg-accent/15 grid place-items-center text-accent font-mono font-semibold text-sm ring-1 ring-accent/25">
           SP
         </div>
-        <span className="font-sans font-semibold text-ink text-[15px] tracking-tight">StudyPilot</span>
+        <span className="font-sans font-semibold text-ink text-[15px] tracking-tight">KAI</span>
         <span className="font-mono text-[10px] text-ink/40 tracking-[0.2em] uppercase hidden sm:inline">AI</span>
       </Link>
       <nav className="hidden md:flex items-center gap-8 font-sans text-sm text-ink/55">

@@ -12,13 +12,13 @@ import {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "StudyPilot AI — Adaptive study plans that re-route with you" },
+      { title: "KAI — Adaptive study plans that re-route with you" },
       {
         name: "description",
         content:
-          "StudyPilot AI builds an adaptive study plan from your exams, subjects and real hours — then re-routes it when you miss a session.",
+          "KAI builds an adaptive study plan from your exams, subjects and real hours — then re-routes it when you miss a session.",
       },
-      { property: "og:title", content: "StudyPilot AI — Adaptive study planning" },
+      { property: "og:title", content: "KAI — Adaptive study planning" },
       {
         property: "og:description",
         content: "Your AI-powered path from goals to results. Plans that adapt when life interferes.",
@@ -45,7 +45,7 @@ function Index() {
               Your AI-powered path from goals to results
             </h1>
             <p className="font-sans text-pretty text-ink/60 text-base sm:text-lg mt-5 max-w-[46ch]">
-              StudyPilot reads your sessions, then quietly re-routes the plan around what actually happened — no more
+              KAI reads your sessions, then quietly re-routes the plan around what actually happened — no more
               staring at an empty Sunday.
             </p>
             <div className="flex flex-wrap items-center gap-3 mt-8">

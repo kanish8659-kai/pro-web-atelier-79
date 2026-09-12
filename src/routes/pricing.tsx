@@ -6,12 +6,12 @@ import { PricingSection, ClosingCta } from "@/components/sections";
 export const Route = createFileRoute("/pricing")({
   head: () => ({
     meta: [
-      { title: "Pricing — StudyPilot AI" },
+      { title: "Pricing — KAI" },
       {
         name: "description",
-        content: "StudyPilot AI is free forever for one active plan. Pro adds the AI assistant and full analytics for $9/month.",
+        content: "KAI is free forever for one active plan. Pro adds the AI assistant and full analytics for $9/month.",
       },
-      { property: "og:title", content: "Pricing — StudyPilot AI" },
+      { property: "og:title", content: "Pricing — KAI" },
       {
         property: "og:description",
         content: "Free forever for one plan. Pro at $9/month for unlimited plans, the AI assistant and full analytics.",

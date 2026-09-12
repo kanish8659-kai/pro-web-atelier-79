@@ -6,13 +6,13 @@ import { HowItWorksSection, ClosingCta } from "@/components/sections";
 export const Route = createFileRoute("/how-it-works")({
   head: () => ({
     meta: [
-      { title: "How it works — StudyPilot AI" },
+      { title: "How it works — KAI" },
       {
         name: "description",
         content:
-          "Set your exams and honest hours, let StudyPilot draft the route, then log sessions and watch the plan adapt.",
+          "Set your exams and honest hours, let KAI draft the route, then log sessions and watch the plan adapt.",
       },
-      { property: "og:title", content: "How it works — StudyPilot AI" },
+      { property: "og:title", content: "How it works — KAI" },
       {
         property: "og:description",
         content: "Three moves: set the goal, get the route, log sessions while the plan adapts.",
