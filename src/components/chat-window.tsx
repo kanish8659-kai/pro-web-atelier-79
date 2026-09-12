@@ -85,7 +85,7 @@ export function ChatWindow({
           {messages.length === 0 ? (
             <ConversationEmptyState
               title="What are you studying for?"
-              description="Tell StudyPilot your exams, subjects and the hours you actually have."
+              description="Tell KAI your exams, subjects and the hours you actually have."
             >
               <div className="flex flex-col gap-2 mt-5 w-full max-w-md">
                 {SUGGESTIONS.map((s) => (
@@ -136,7 +136,7 @@ export function ChatWindow({
             <PromptInputTextarea
               value={text}
               onChange={(e) => setText(e.target.value)}
-              placeholder="Ask for a plan, or tell StudyPilot what changed…"
+              placeholder="Ask for a plan, or tell KAI what changed…"
             />
             <PromptInputFooter className="justify-end">
               <PromptInputSubmit status={status} disabled={!text.trim() || busy} />

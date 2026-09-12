@@ -172,7 +172,7 @@ export function EngineSection() {
           <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-accent mb-3">Spaced revision</p>
           <h3 className="font-display font-medium text-ink text-xl mb-2">Revisits land on time</h3>
           <p className="font-sans text-sm text-ink/55">
-            Timing is the whole point. StudyPilot spaces each revisit to the exact moment before you'd forget, so effort
+            Timing is the whole point. KAI spaces each revisit to the exact moment before you'd forget, so effort
             compounds instead of piling up.
           </p>
         </div>
@@ -216,7 +216,7 @@ export function HowItWorksSection() {
     {
       n: "03",
       title: "Log, and let it adapt",
-      body: "Tap a session done. StudyPilot re-plans the rest before you've even asked.",
+      body: "Tap a session done. KAI re-plans the rest before you've even asked.",
     },
   ];
   return (
@@ -315,7 +315,7 @@ export function ClosingCta() {
           The plan that keeps up with you
         </h2>
         <p className="font-sans text-pretty text-ink/60 text-base sm:text-lg mt-4 max-w-[44ch] mx-auto">
-          Set the goal once. StudyPilot handles the re-routing, the timing, and the proof.
+          Set the goal once. KAI handles the re-routing, the timing, and the proof.
         </p>
         <Link
           to="/chat"

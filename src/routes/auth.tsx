@@ -8,12 +8,12 @@ import { useAuth } from "@/hooks/use-auth";
 export const Route = createFileRoute("/auth")({
   head: () => ({
     meta: [
-      { title: "Sign in — StudyPilot AI" },
+      { title: "Sign in — KAI" },
       {
         name: "description",
-        content: "Sign in to StudyPilot AI to save your study plans and pick up every conversation where you left off.",
+        content: "Sign in to KAI to save your study plans and pick up every conversation where you left off.",
       },
-      { property: "og:title", content: "Sign in — StudyPilot AI" },
+      { property: "og:title", content: "Sign in — KAI" },
       { property: "og:description", content: "Access your saved adaptive study plans." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -97,14 +97,14 @@ function AuthPage() {
           <div className="size-7 rounded-lg bg-accent/15 grid place-items-center text-accent font-mono font-semibold text-sm ring-1 ring-accent/25">
             SP
           </div>
-          <span className="font-sans font-semibold text-ink text-[15px] tracking-tight">StudyPilot</span>
+          <span className="font-sans font-semibold text-ink text-[15px] tracking-tight">KAI</span>
         </Link>
         <div>
           <h2 className="font-display text-3xl text-ink max-w-[18ch] leading-tight">
             Plans that re-route the moment life interferes.
           </h2>
           <p className="font-sans text-ink/55 mt-4 max-w-[42ch]">
-            Save every conversation, revisit any plan, and let StudyPilot rebuild the week around what actually
+            Save every conversation, revisit any plan, and let KAI rebuild the week around what actually
             happened.
           </p>
         </div>
@@ -163,7 +163,7 @@ function AuthPage() {
           </form>
 
           <p className="font-sans text-sm text-ink/50 mt-5">
-            {mode === "signup" ? "Already have an account?" : "New to StudyPilot?"}{" "}
+            {mode === "signup" ? "Already have an account?" : "New to KAI?"}{" "}
             <button
               className="text-ink underline underline-offset-4"
               onClick={() => setMode(mode === "signup" ? "signin" : "signup")}

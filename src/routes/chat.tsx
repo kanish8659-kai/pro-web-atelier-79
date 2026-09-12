@@ -10,12 +10,12 @@ import { ChatContext } from "@/lib/chat-context";
 export const Route = createFileRoute("/chat")({
   head: () => ({
     meta: [
-      { title: "Study assistant — StudyPilot AI" },
+      { title: "Study assistant — KAI" },
       {
         name: "description",
-        content: "Chat with StudyPilot AI to build, adjust and re-route your adaptive study plan.",
+        content: "Chat with KAI to build, adjust and re-route your adaptive study plan.",
       },
-      { property: "og:title", content: "Study assistant — StudyPilot AI" },
+      { property: "og:title", content: "Study assistant — KAI" },
       { property: "og:description", content: "Build and re-route your study plan in conversation." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -85,7 +85,7 @@ function ChatLayout() {
               <div className="size-6 rounded-md bg-accent/15 grid place-items-center text-accent font-mono text-[11px] font-semibold ring-1 ring-accent/25">
                 SP
               </div>
-              <span className="font-sans font-semibold text-ink text-sm">StudyPilot</span>
+              <span className="font-sans font-semibold text-ink text-sm">KAI</span>
             </Link>
           </div>
           <div className="px-3">
